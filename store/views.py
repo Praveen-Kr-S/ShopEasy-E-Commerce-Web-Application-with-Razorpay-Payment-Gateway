@@ -8,9 +8,9 @@ import razorpay
 from django.contrib.auth.decorators import login_required
 
 
-RAZORPAY_KEY_ID = "***"
+RAZORPAY_KEY_ID = "YOUR_RAZORPAY_KEY_ID"
 
-RAZORPAY_KEY_SECRET = "***"
+RAZORPAY_KEY_SECRET = "YOUR_RAZORPAY_SECRET_KEY"
 
 
 def home(request):
